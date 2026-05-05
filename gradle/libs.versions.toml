@@ -8,7 +8,7 @@ jvmTarget = "17"
 libVersion = "6.3.0"
 
 kotlin = "2.3.21"
-agp = "9.2.0"
+agp = "9.2.1"
 
 detekt = "1.23.8"
 detektCompose = "0.5.8"
