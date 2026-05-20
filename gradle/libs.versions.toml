@@ -11,7 +11,7 @@ kotlin = "2.3.21"
 agp = "9.2.0"
 
 detekt = "1.23.8"
-detektCompose = "0.5.8"
+detektCompose = "0.5.9"
 
 appCompat = "1.7.1"
 androidxCore = "1.18.0"
